@@ -65,13 +65,74 @@ section h3 {
   background-color: #f9f9f9;
 }
 
-.activity-card h4 {
-  margin-bottom: 10px;
-  color: #0066cc;
+/* 参加者セクションのスタイル */
+.participants {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #e0e0e0;
 }
 
-.activity-card p {
-  margin-bottom: 8px;
+.participants h5 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.participants-list {
+  list-style: disc;
+  margin-left: 18px;
+  padding-left: 0;
+}
+
+.participant-item {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* 削除ボタンをリストに馴染ませる調整 */
+.participants-list {
+  list-style: disc;
+  margin-left: 20px;
+  padding-left: 18px;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.participant-email {
+  flex: 1;
+  word-break: break-word;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.12s, color 0.12s;
+}
+
+.remove-btn:hover {
+  background-color: rgba(198, 40, 40, 0.08);
+}
+
+.remove-btn:focus {
+  outline: 2px solid rgba(26, 35, 126, 0.12);
+}
+
+/* small tweak: make .info inside participants slightly muted */
+.participants .info {
+  margin: 0;
+  font-size: 13px;
+  color: #666;
 }
 
 .form-group {
