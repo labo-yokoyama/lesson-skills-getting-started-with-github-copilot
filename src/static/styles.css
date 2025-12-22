@@ -90,6 +90,44 @@ section h3 {
   color: #444;
 }
 
+/* 削除ボタンをリストに馴染ませる調整 */
+.participants-list {
+  list-style: disc;
+  margin-left: 20px;
+  padding-left: 18px;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.participant-email {
+  flex: 1;
+  word-break: break-word;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.12s, color 0.12s;
+}
+
+.remove-btn:hover {
+  background-color: rgba(198, 40, 40, 0.08);
+}
+
+.remove-btn:focus {
+  outline: 2px solid rgba(26, 35, 126, 0.12);
+}
+
 /* small tweak: make .info inside participants slightly muted */
 .participants .info {
   margin: 0;

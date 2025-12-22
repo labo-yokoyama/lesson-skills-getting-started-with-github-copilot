@@ -1,2 +1,9 @@
 fastapi
 uvicorn
+
+
+# Testing dependencies
+pytest
+pytest-asyncio
+httpx
+asgi-lifespan
